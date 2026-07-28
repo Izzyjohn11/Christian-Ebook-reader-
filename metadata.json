@@ -1,0 +1,6 @@
+{
+  "name": "Christian Ebook & Bible Reader",
+  "description": "Offline Christian Ebook reader with Bible integration, margin notes, passage highlighting, automatic scripture links, and daily reading plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
